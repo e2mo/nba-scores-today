@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>NBA Scores Today</title>
+    <link rel="stylesheet" href="/styles.css" />
+  </head>
+  <body>
+    <header class="wrap">
+      <h1>NBA Scores</h1>
+      <p id="subhead" class="muted">Loading…</p>
+      <div class="row">
+        <button id="refresh">Refresh</button>
+        <span id="status" class="muted"></span>
+      </div>
+    </header>
+
+    <main class="wrap">
+      <div id="games" class="grid"></div>
+      <div id="empty" class="muted hidden">No games found for “today”.</div>
+      <div id="error" class="error hidden"></div>
+    </main>
+
+    <script src="/app.js" type="module"></script>
+  </body>
+</html>
